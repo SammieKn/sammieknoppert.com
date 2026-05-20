@@ -1,0 +1,14 @@
+Please modify the reference image (example-project-image.png) to create the new project image, keeping the overall template layout fully intact. Apply the following precise changes:
+
+1. LEFT COLUMN:
+Replace the existing text bullets entirely with these new high-contrast white sans-serif bullet points:
+[INSERT BULLET POINTS HERE]
+
+2. MIDDLE COLUMN:
+Retain the exact cartoon character style, face, and clothing from the reference image. Modify only the character's pose, interaction, and props in the center to:
+[INSERT AVATAR ACTION HERE]
+
+3. RIGHT COLUMN:
+Replace the existing illustration on the right panel completely with a new high-tech concept illustration:
+[INSERT VISUAL CONCEPT HERE]
+Ensure the new illustration is drawn using glowing neon teal, royal blue, and apricot orange lines on the dark background.

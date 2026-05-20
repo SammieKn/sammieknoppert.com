@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
+import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { ProjectLinks } from "@/components/projects/project-links";
 import { TagList } from "@/components/ui/tag";
@@ -45,15 +46,14 @@ export function ProjectCard({ project }: ProjectCardProps) {
 
             <TagList tags={project.tags} size="sm" className="gap-1.5" />
 
-            <div className="flex items-center justify-between gap-2">
+            <div className="flex flex-wrap items-center gap-3 pt-2">
               <ProjectLinks links={project.links} variant="compact" />
-              <Link
-                href={`/projects/${project.slug}`}
-                className="flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-primary"
-              >
-                Read more
-                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-              </Link>
+              <Button asChild size="sm" className="ml-auto">
+                <Link href={`/projects/${project.slug}`}>
+                  Read more
+                  <ArrowRight className="ml-2 h-4 w-4" />
+                </Link>
+              </Button>
             </div>
           </div>
         </div>

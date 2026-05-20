@@ -1,0 +1,35 @@
+{
+  "palette_name": "Website Core Theme",
+  "colors": [
+    {
+      "variable_name": "Canvas",
+      "usage": "Main Background",
+      "hex": "#020817"
+    },
+    {
+      "variable_name": "Surface",
+      "usage": "Cards & Containers",
+      "hex": "#1e293b"
+    },
+    {
+      "variable_name": "Typography",
+      "usage": "Main Text",
+      "hex": "#f8fafc"
+    },
+    {
+      "variable_name": "Subtle",
+      "usage": "Muted Text & Icons",
+      "hex": "#94a3b8"
+    },
+    {
+      "variable_name": "Brand",
+      "usage": "Accent Color",
+      "hex": "#3b82f6"
+    }
+  ],
+  "brand_style": {
+    "typography": "Clean, high-contrast white sans-serif typography.",
+    "ui_concept": "A modern, high-tech dark mode user interface. Deep midnight-navy background. Minimalist layout featuring subtle glassmorphism borders and distinct data visualization elements in vibrant neon accents of royal blue, seafoam teal, and apricot orange. The aesthetic is professional, sleek, and software-focused, resembling a premium SaaS dashboard or developer tool.",
+    "avatar_style": "Playful 3D claymation/cartoon avatar character (Gemini Nano Banana style) with consistent features, skin tones, and clothing, active in the context of the project."
+  }
+}

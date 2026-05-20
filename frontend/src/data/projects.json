@@ -18,5 +18,19 @@
     "links": {
       "code": "https://github.com/SammieKn/tekstherkenning-ark"
     }
+  },
+  {
+    "slug": "product-owner-arcadis",
+    "title": "Going from Projects to Products @ Arcadis",
+    "date": "2026-05-19",
+    "summary": "Scaling a centralized development incubator to bridge the gap between business and technology.",
+    "cover": "/images/projects/product-owner-arcadis.webp",
+    "featured": false,
+    "tags": [
+      "Product Management",
+      "Agile Leadership",
+      "Corporate Innovation",
+      "Arcadis"
+    ]
   }
 ]
