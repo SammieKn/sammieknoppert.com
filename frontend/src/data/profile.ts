@@ -8,7 +8,7 @@ export const workExperience = [
   {
     company: "Arcadis",
     role: "Product Owner",
-    startDate: "2024-11",
+    startDate: "2025-11",
     endDate: "Present",
     avatarSrc: "/images/avatar/avatar_product_owner.webp",
     tags: ["Agile", "Stakeholder Management", "Requirements Analysis", "Scrum"],
