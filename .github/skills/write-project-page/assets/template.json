@@ -1,0 +1,13 @@
+{
+  "slug": "[slug]",
+  "title": "[Title of the Project]",
+  "date": "YYYY-MM-DD",
+  "summary": "[1-sentence summary that highlights the main outcome/metric]",
+  "cover": "/images/projects/[slug]-cover.webp",
+  "featured": false,
+  "tags": ["[Tag 1]", "[Tag 2]", "[Tag 3]"],
+  "links": {
+    "code": "https://github.com/...",
+    "live": "https://..."
+  }
+}
