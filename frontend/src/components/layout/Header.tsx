@@ -57,10 +57,10 @@ export function Header() {
     router.push("/projects");
   }
 
-  function handleLabNav() {
-    setMobileMenuOpen(false);
-    router.push("/lab");
-  }
+  // function handleLabNav() {
+  //   setMobileMenuOpen(false);
+  //   router.push("/lab");
+  // }
 
   useEffect(() => {
     if (sessionStorage.getItem(DISABLE_SMOOTH_SCROLL_ONCE_KEY) === "1") {
