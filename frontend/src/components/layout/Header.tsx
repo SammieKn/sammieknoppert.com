@@ -104,7 +104,7 @@ export function Header() {
               </NavigationMenuItem>
             ))}
 
-            <NavigationMenuItem>
+            {/* <NavigationMenuItem>
               <NavigationMenuLink
                 asChild
                 className={navigationMenuTriggerStyle()}
@@ -116,7 +116,7 @@ export function Header() {
                   Lab
                 </Link>
               </NavigationMenuLink>
-            </NavigationMenuItem>
+            </NavigationMenuItem> */}
 
             <NavigationMenuItem>
               <NavigationMenuLink
@@ -184,13 +184,13 @@ export function Header() {
                     {item.label}
                   </button>
                 ))}
-                <button
+                {/* <button
                   type="button"
                   onClick={handleLabNav}
                   className="flex items-center rounded-lg px-4 py-3 text-left text-lg font-medium transition-colors hover:bg-accent hover:text-primary"
                 >
                   Lab
-                </button>
+                </button> */}
                 <button
                   type="button"
                   onClick={handleProjectsNav}
