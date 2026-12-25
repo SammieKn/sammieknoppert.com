@@ -54,7 +54,7 @@ Optional (for future backend development):
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/sammieknoppert/sammieknoppert.com.git
+git clone https://github.com/SammieKn/sammieknoppert.com.git
 cd sammieknoppert.com
 ```
 
@@ -203,5 +203,5 @@ This project is licensed under the **Apache License 2.0** — see the [LICENSE](
 **Sammie Knoppert**
 
 - Website: [sammieknoppert.com](https://sammieknoppert.com)
-- GitHub: [@sammieknoppert](https://github.com/sammieknoppert)
+- GitHub: [@SammieKn](https://github.com/SammieKn)
 - LinkedIn: [Sammie Knoppert](https://linkedin.com/in/sammieknoppert)

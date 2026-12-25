@@ -36,7 +36,7 @@ export function Footer() {
           <a
             href={LINKEDIN}
             target="_blank"
-            rel="noreferrer"
+            rel="me noreferrer"
             className="group inline-flex items-center gap-2 transition-colors hover:text-primary"
           >
             <Linkedin className="h-4 w-4" />
@@ -48,7 +48,7 @@ export function Footer() {
           <a
             href={GITHUB}
             target="_blank"
-            rel="noreferrer"
+            rel="me noreferrer"
             className="group inline-flex items-center gap-2 transition-colors hover:text-primary"
           >
             <Github className="h-4 w-4" />

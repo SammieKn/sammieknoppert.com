@@ -90,7 +90,7 @@ export function Contact() {
                     variant="outline"
                     className="group border-border transition-all hover:-translate-y-px hover:border-primary/30 hover:bg-primary/5 hover:shadow-sm"
                   >
-                    <a href={LINKEDIN} target="_blank" rel="noreferrer">
+                    <a href={LINKEDIN} target="_blank" rel="me noreferrer">
                       <Linkedin className="mr-2 h-4 w-4 transition-colors group-hover:text-primary" />
                       LinkedIn
                     </a>
@@ -100,7 +100,7 @@ export function Contact() {
                     variant="outline"
                     className="group border-border transition-all hover:-translate-y-px hover:border-primary/30 hover:bg-primary/5 hover:shadow-sm"
                   >
-                    <a href={GITHUB} target="_blank" rel="noreferrer">
+                    <a href={GITHUB} target="_blank" rel="me noreferrer">
                       <Github className="mr-2 h-4 w-4 transition-colors group-hover:text-primary" />
                       GitHub
                     </a>

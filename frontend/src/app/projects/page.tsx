@@ -3,11 +3,14 @@ import { FeaturedProjectCard } from "@/components/projects/featured-project-card
 import { ProjectCard } from "@/components/projects/project-card";
 import { SectionHeader } from "@/components/ui/section-header";
 import { getFeaturedProject, getOtherProjects } from "@/lib/mdx";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata = {
+export const metadata = buildPageMetadata({
   title: "Projects",
-  description: "A selection of projects and experiments.",
-};
+  description:
+    "Projects by Sammie Knoppert: AI, data and automation tools for civil engineering and asset management, including work at Arcadis and the Municipality of Amsterdam.",
+  path: "/projects",
+});
 
 export default function ProjectsPage() {
   const featured = getFeaturedProject();
