@@ -95,13 +95,16 @@ export function Hero() {
         <div className="flex flex-col gap-8">
           {/* Badge */}
           <div className="animate-fade-in">
-            <span className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-4 py-1.5 text-sm font-medium text-primary backdrop-blur-sm">
+            <Link
+              href="/#about"
+              className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-4 py-1.5 text-sm font-medium text-primary backdrop-blur-sm transition-colors hover:border-primary/40 hover:bg-primary/10"
+            >
               <span className="relative flex h-2 w-2">
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-chart-2 opacity-75" />
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-chart-2" />
               </span>
-              Available for opportunities
-            </span>
+              Starting as AI Engineer at Arcadis in 2027
+            </Link>
           </div>
 
           {/* Main heading */}

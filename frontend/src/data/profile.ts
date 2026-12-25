@@ -1,10 +1,23 @@
 // Import types for type annotations
-import type { Education, Skill } from "@/types/profile";
+import type { Education, Skill, WorkExperience } from "@/types/profile";
 
 // Re-export types from the types folder
 export type { WorkExperience, Education, Skill } from "@/types/profile";
 
-export const workExperience = [
+export const workExperience: WorkExperience[] = [
+  {
+    company: "Arcadis",
+    role: "AI Engineer",
+    startDate: "2027",
+    avatarSrc: "/images/avatar/avatar_work.webp",
+    tags: ["AI Engineering", "LLMs", "Python", "Automation"],
+    hook: "At the beginning of 2027, I start full-time as an AI Engineer at Arcadis.",
+    description: `I joined Arcadis in 2023 as an asset management consultant, inspecting bridges and automating the boring parts of the job one script at a time. That grew into data science work, and then into the Product Owner role for our development incubator.
+
+Two projects from that time show why this step makes sense to me. With the **Bridge Inspection Assistant**, I used LLMs to help inspectors turn brief field notes into professional reports. For the **Municipality of Amsterdam**, the best answer turned out to be less AI and a solid data pipeline, with a human in the loop.
+
+AI has been part of my work for years. From 2027, it is my full-time job. I'm taking the field experience and the product mindset with me: start with the problem, and only then pick the technology.`,
+  },
   {
     company: "Arcadis",
     role: "Product Owner",
