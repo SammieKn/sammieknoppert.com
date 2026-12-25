@@ -11,6 +11,7 @@ import { SectionHeader } from "@/components/ui/section-header";
 import { Tag } from "@/components/ui/tag";
 import { getProjectBySlug } from "@/lib/mdx";
 import { getMdxContent, getMdxProjectSlugs } from "@/lib/mdx-loader";
+import { buildPageMetadata } from "@/lib/seo";
 
 type PageProps = {
   params: Promise<{ slug: string }>;
@@ -29,10 +30,12 @@ export async function generateMetadata({ params }: PageProps) {
     return { title: "Project Not Found" };
   }
 
-  return {
+  return buildPageMetadata({
     title: project.title,
     description: project.summary,
-  };
+    path: `/projects/${slug}`,
+    type: "article",
+  });
 }
 
 export default async function ProjectDetailPage({ params }: PageProps) {

@@ -16,20 +16,23 @@ function FloatingShapes() {
         {
           position: "-right-32 -top-32",
           size: "h-96 w-96",
-          gradient: "bg-gradient-to-br from-primary/25 via-chart-1/15 to-transparent dark:from-primary/20 dark:via-chart-1/10",
+          gradient:
+            "bg-gradient-to-br from-primary/25 via-chart-1/15 to-transparent dark:from-primary/20 dark:via-chart-1/10",
           blur: "blur-3xl",
         },
         {
           position: "-bottom-24 -left-24",
           size: "h-72 w-72",
-          gradient: "bg-gradient-to-tr from-chart-2/20 via-primary/15 to-transparent dark:from-chart-2/15 dark:via-primary/10",
+          gradient:
+            "bg-gradient-to-tr from-chart-2/20 via-primary/15 to-transparent dark:from-chart-2/15 dark:via-primary/10",
           blur: "blur-3xl",
           animationDelay: "1s",
         },
         {
           position: "right-1/4 top-1/3",
           size: "h-48 w-48",
-          gradient: "bg-gradient-to-br from-chart-4/15 to-transparent dark:from-chart-4/10",
+          gradient:
+            "bg-gradient-to-br from-chart-4/15 to-transparent dark:from-chart-4/10",
           blur: "blur-2xl",
           animationDelay: "2s",
         },
@@ -106,25 +109,27 @@ export function Hero() {
 
           {/* Main heading */}
           <div className="space-y-4">
-            <p
-              className="animate-fade-in-up text-lg font-medium text-muted-foreground"
-              style={{ animationDelay: "0.1s" }}
-            >
-              Hi, I&apos;m Sammie Knoppert 👋
-            </p>
-
-            <h1
-              className="animate-fade-in-up text-balance text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl"
-              style={{ animationDelay: "0.2s" }}
-            >
-              Building the{" "}
-              <span className="relative">
-                <span className="bg-gradient-to-r from-primary via-chart-1 to-chart-2 bg-clip-text text-transparent">
-                  Bridge
-                </span>
-                <span className="absolute -bottom-1 left-0 h-1 w-full rounded-full bg-gradient-to-r from-primary via-chart-1 to-chart-2 opacity-50" />
+            {/* The name is part of the h1 so search engines link it to this page */}
+            <h1 className="space-y-4">
+              <span
+                className="animate-fade-in-up block text-lg font-medium text-muted-foreground"
+                style={{ animationDelay: "0.1s" }}
+              >
+                Hi, I&apos;m Sammie Knoppert 👋
               </span>{" "}
-              between Civil Engineering & AI
+              <span
+                className="animate-fade-in-up block text-balance text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl"
+                style={{ animationDelay: "0.2s" }}
+              >
+                Building the{" "}
+                <span className="relative">
+                  <span className="bg-gradient-to-r from-primary via-chart-1 to-chart-2 bg-clip-text text-transparent">
+                    Bridge
+                  </span>
+                  <span className="absolute -bottom-1 left-0 h-1 w-full rounded-full bg-gradient-to-r from-primary via-chart-1 to-chart-2 opacity-50" />
+                </span>{" "}
+                between Civil Engineering & AI
+              </span>
             </h1>
 
             {/* Typing effect */}

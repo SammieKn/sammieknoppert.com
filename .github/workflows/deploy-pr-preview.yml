@@ -38,6 +38,9 @@ jobs:
         run: npm ci
 
       - name: Build OpenNext bundle
+        env:
+          # Keep public preview copies out of search results
+          NEXT_PUBLIC_NOINDEX: "true"
         run: npx opennextjs-cloudflare build
 
       - name: Create PR-specific Wrangler config

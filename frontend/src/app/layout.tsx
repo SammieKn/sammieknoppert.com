@@ -4,6 +4,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { ScrollManager } from "@/components/layout/ScrollManager";
+import { OG_IMAGE, SITE_NAME, SITE_URL } from "@/lib/seo";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -17,12 +18,18 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL || "https://sammieknoppert.com",
-  ),
-  title: "Sammie Knoppert | Product Owner & Data Scientist",
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: "Sammie Knoppert | Product Owner & Data Scientist",
+    template: `%s | ${SITE_NAME}`,
+  },
+  // PR previews are public copies of the site; keep them out of search results.
+  robots:
+    process.env.NEXT_PUBLIC_NOINDEX === "true"
+      ? { index: false, follow: false }
+      : { index: true, follow: true, "max-image-preview": "large" },
   description:
-    "Product Owner and Data Scientist specializing in asset management automation, AI/ML solutions, and data-driven product development. Experience with Python, Databricks, Azure, and LLMs.",
+    "Sammie Knoppert is a Product Owner and Data Scientist specializing in asset management automation, AI/ML solutions, and data-driven product development. Experience with Python, Databricks, Azure, and LLMs.",
   keywords: [
     "Product Owner",
     "Data Scientist",
@@ -37,16 +44,9 @@ export const metadata: Metadata = {
     title: "Sammie Knoppert | Product Owner & Data Scientist",
     description:
       "Product Owner and Data Scientist specializing in asset management automation and AI/ML solutions.",
-    url: "https://sammieknoppert.com",
-    siteName: "Sammie Knoppert Portfolio",
-    images: [
-      {
-        url: "/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: "Sammie Knoppert Portfolio",
-      },
-    ],
+    url: "/",
+    siteName: SITE_NAME,
+    images: [OG_IMAGE],
     locale: "en_US",
     type: "website",
   },
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
     title: "Sammie Knoppert | Product Owner & Data Scientist",
     description:
       "Product Owner and Data Scientist specializing in asset management automation and AI/ML solutions.",
-    images: ["/og-image.png"],
+    images: [OG_IMAGE.url],
   },
 };
 
