@@ -24,7 +24,7 @@
 
 | Layer       | Technology                                                                                                                                                                                           |
 | ----------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Framework   | ![Next.js](https://img.shields.io/badge/Next.js-16.1.1-black?logo=next.js) ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)                                                         |
+| Framework   | ![Next.js](https://img.shields.io/badge/Next.js-16.5.3-black?logo=next.js) ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)                                                         |
 | Language    | ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)                                                                                                      |
 | Styling     | ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)                                                                                                 |
 | UI Library  | ![shadcn/ui](https://img.shields.io/badge/shadcn/ui-latest-000000?logo=shadcnui) ![Radix UI](https://img.shields.io/badge/Radix_UI-latest-161618?logo=radixui)                                       |
@@ -39,7 +39,7 @@
 
 Ensure you have the following installed before proceeding:
 
-- **Node.js** ≥ 18.x ([Download](https://nodejs.org/))
+- **Node.js** ≥ 22.19 ([Download](https://nodejs.org/))
 - **npm** ≥ 9.x (comes with Node.js)
 - **Git** ([Download](https://git-scm.com/))
 
