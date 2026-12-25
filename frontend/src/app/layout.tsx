@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     siteName: "Sammie Knoppert Portfolio",
     images: [
       {
-        url: "/images/og-image.png", // You'll need to create this
+        url: "/og-image.png",
         width: 1200,
         height: 630,
         alt: "Sammie Knoppert Portfolio",
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
     title: "Sammie Knoppert | Product Owner & Data Scientist",
     description:
       "Product Owner and Data Scientist specializing in asset management automation and AI/ML solutions.",
-    images: ["/images/og-image.png"],
+    images: ["/og-image.png"],
   },
 };
 
