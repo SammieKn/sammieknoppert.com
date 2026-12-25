@@ -2,7 +2,8 @@ export interface WorkExperience {
   company: string;
   role: string;
   startDate: string;
-  endDate: string;
+  /** Omit for a role that has not started yet */
+  endDate?: string;
   /** The eye-catching hook sentence displayed prominently */
   hook: string;
   /** Full description with markdown support, shown when expanded */

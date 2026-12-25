@@ -75,7 +75,10 @@ export function RoleCard({ role, className }: RoleCardProps) {
                 {role.role}
               </h3>
               <p className="text-xs font-medium text-muted-foreground sm:text-sm">
-                {role.company} · {role.startDate} — {role.endDate}
+                {role.company} ·{" "}
+                {role.endDate
+                  ? `${role.startDate} — ${role.endDate}`
+                  : `Starting ${role.startDate}`}
               </p>
             </div>
 
